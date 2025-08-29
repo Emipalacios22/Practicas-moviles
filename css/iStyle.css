@@ -1,0 +1,13 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.main-container {
+  height: 100vh; /* Toda la pantalla sin scroll */
+}
+
+main {
+  flex: 1; /* El bloque gris se expande para ocupar el espacio sobrante */
+}
